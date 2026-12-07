@@ -1,5 +1,10 @@
 This file is repository-local provenance metadata. It is not part of the upstream pstack tree.
 
+The following files in this directory are also repository-local and are not part of the upstream pstack tree:
+
+- NOTICE.md
+- 说明.md
+
 The other files in this directory are a verbatim copy of the Cursor marketplace plugin "pstack" v0.15.51 (MIT License, Copyright (c) 2026 Lauren Tan).
 
 Upstream commit: https://github.com/cursor/plugins/commit/dc596cc050ee187d0a3d67360e764e4c8238f543
