@@ -1,9 +1,9 @@
 This file is repository-local provenance metadata. It is not part of the upstream pstack tree.
 
-The other files in this directory are a verbatim copy of the Cursor marketplace plugin "pstack" v0.15.48 (MIT License, Copyright (c) 2026 Lauren Tan).
+The other files in this directory are a verbatim copy of the Cursor marketplace plugin "pstack" v0.15.51 (MIT License, Copyright (c) 2026 Lauren Tan).
 
-Upstream commit: https://github.com/cursor/plugins/commit/ca782ed8b3c2c521cead8e1720d55c3a5dbf2347
+Upstream commit: https://github.com/cursor/plugins/commit/dc596cc050ee187d0a3d67360e764e4c8238f543
 Upstream path: pstack/
-Upstream tree: 971573532de6714a4ddff8ec39b52d021ebf161a
-Latest pstack change included: https://github.com/cursor/plugins/commit/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc
+Upstream tree: defc4895e1ba72b7192d051a9560ee9d0c6ad363
+Latest pstack change included: https://github.com/cursor/plugins/commit/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb
 Copied for archival use inside liang9886703/agent-build.
